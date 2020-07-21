@@ -1,5 +1,6 @@
 ## Format Documentation
 The format the schema will be documented in:
+
 **FieldName**: Data Type, Description
 
 ### User Accounts
