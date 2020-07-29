@@ -36,28 +36,10 @@
 |------|------|------|
 |**DeviceId**|Integer|Sequential Id Number|
 |**Timestamp**|DateTime|Date/Time of Account creation| 
-|**TemperatureIndoor**|Float|Decimal integer (34.1, 62.2)|
-|**TemperatureOutdoor**|Float|Decimal integer (34.1, 62.2)|
-|**HumidityIndoor**|Float|Decimal integer (34.1, 62.2)|
-|**HumidityOutdoor**|Float|Decimal integer (34.1, 62.2)|
-
-### Measurement External Controls
-| FieldName | Data Type | Description |
-|------|------|------|
-|**Timestamp**|DateTime|Date/Time of Account creation|
-|**DatasourceId**|Int|Number|
-|**DeviceId**|Integer|Sequential Id Number|
 |**Temperature**|Float|Decimal integer (34.1, 62.2)|
+|**TemperatureSetPointCool**|Int|Whole Number|
+|**TemperatureSetPointHeat**|Int|Whole Number|
 |**Humidity**|Float|Decimal integer (34.1, 62.2)|
-
-### External Control Sources
-| FieldName | Data Type | Description |
-|------|------|------|
-|**DatasourceId**|Sequential Id Number|
-|**SourceName**|String|Alphanumeric Company/Org Name|
-|**TemperatureSD**|Float|Decimal integer (1.0)|
-|**HumiditySD**|Float|Decimal integer (1.0)|
-
 
 ### User Accounts
 | FieldName | Data Type | Description |
