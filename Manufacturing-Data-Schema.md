@@ -13,11 +13,11 @@
 | FieldName | Data Type | Description |
 |------|------|------|
 |**DeviceId**|Integer|Sequential Id Number|
-|**Test1**|bit|Boolean of pass or no pass|
-|**Test2**|bit|Boolean of pass or no pass|
-|**Test3**|bit|Boolean of pass or no pass|
-|**Test4**|bit|Boolean of pass or no pass|
-|**Test5**|bit|Boolean of pass or no pass|
+|**VoltageTest**|bit|Boolean of pass or no pass|
+|**SoftwareTest**|bit|Boolean of pass or no pass|
+|**PowerCycleTest**|bit|Boolean of pass or no pass|
+|**ClimateReadingTest**|bit|Boolean of pass or no pass|
+|**ReportMeasurementsTest**|bit|Boolean of pass or no pass|
 |**QcPass**|bit|Boolean of pass or no pass|
 
 ### Schematic Info
