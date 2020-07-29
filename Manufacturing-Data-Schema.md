@@ -9,15 +9,14 @@
 |**BuildStart**|DateTime|Date/Time of Account creation|
 |**BuildEnd**|DateTime|Date/Time of Account creation|
 
-### Quality Control
+### Quality Control Tests
 | FieldName | Data Type | Description |
 |------|------|------|
 |**DeviceId**|Integer|Sequential Id Number|
-|**VoltageTest**|bit|Boolean of pass or no pass|
-|**SoftwareTest**|bit|Boolean of pass or no pass|
-|**PowerCycleTest**|bit|Boolean of pass or no pass|
+|**PowerCycle**|bit|Boolean of pass or no pass|
+|**SoftwareOperation**|bit|Boolean of pass or no pass|
 |**ClimateReadingTest**|bit|Boolean of pass or no pass|
-|**ReportMeasurementsTest**|bit|Boolean of pass or no pass|
+|**NetworkConnectivity**|bit|Boolean of pass or no pass|
 |**QcPass**|bit|Boolean of pass or no pass|
 
 ### Schematic Info
