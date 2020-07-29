@@ -40,6 +40,9 @@
 |**TemperatureSetPointCool**|Int|Whole Number|
 |**TemperatureSetPointHeat**|Int|Whole Number|
 |**Humidity**|Float|Decimal integer (34.1, 62.2)|
+|**LocationTemperature**|Float|Decimal integer (34.1, 62.2)|
+|**LocationHumidity**|Float|Decimal integer (34.1, 62.2)|
+
 
 ### User Accounts
 | FieldName | Data Type | Description |
