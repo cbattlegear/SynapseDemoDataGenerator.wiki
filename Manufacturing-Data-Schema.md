@@ -13,12 +13,12 @@
 | FieldName | Data Type | Description |
 |------|------|------|
 |**DeviceId**|Integer|Sequential Id Number|
-|**Test1**|bit|Int (1,0)|
-|**Test2**|bit|Int (1,0)|
-|**Test3**|bit|Int (1,0)|
-|**Test4**|bit|Int (1,0)|
-|**Test5**|bit|Int (1,0)|
-|**QcPass**|bit|Int (1,0)|
+|**Test1**|bit|Boolean of pass or no pass|
+|**Test2**|bit|Boolean of pass or no pass|
+|**Test3**|bit|Boolean of pass or no pass|
+|**Test4**|bit|Boolean of pass or no pass)|
+|**Test5**|bit|Boolean of pass or no pass|
+|**QcPass**|bit|Boolean of pass or no pass|
 
 ### Schematic Info
 | FieldName | Data Type | Description |
