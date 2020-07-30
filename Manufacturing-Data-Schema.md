@@ -15,7 +15,7 @@
 |**DeviceId**|Integer|Sequential Id Number|
 |**PowerCycle**|bit|Boolean of pass or no pass|
 |**SoftwareOperation**|bit|Boolean of pass or no pass|
-|**ClimateReadingTest**|bit|Boolean of pass or no pass|
+|**ClimateReading**|bit|Boolean of pass or no pass|
 |**NetworkConnectivity**|bit|Boolean of pass or no pass|
 |**QcPass**|bit|Boolean of pass or no pass|
 
